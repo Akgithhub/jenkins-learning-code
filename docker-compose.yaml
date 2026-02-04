@@ -33,3 +33,4 @@ services:
       - ./client/.env            # Load environment variables for the frontend build/runtime
     depends_on:
       - backend                  # Ensures backend container starts before frontend
+
